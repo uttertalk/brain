@@ -1,0 +1,54 @@
+{
+  "name": "utter-brain",
+  "version": "0.1.2",
+  "description": "The brain behind Utter: every prompt, the step loop, signed plans and the style sheet check, exactly as they run on app.utter.talk.",
+  "keywords": [
+    "ai",
+    "llm",
+    "voice",
+    "assistant",
+    "saas",
+    "prompts",
+    "agent",
+    "safety",
+    "claude",
+    "gemini"
+  ],
+  "license": "SEE LICENSE IN LICENSE.md",
+  "homepage": "https://www.utter.talk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uttertalk/brain.git"
+  },
+  "bugs": {
+    "url": "https://github.com/uttertalk/brain/issues"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm test",
+    "test": "npm run build && node --test test/brain.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
