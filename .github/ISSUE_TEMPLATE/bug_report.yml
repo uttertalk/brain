@@ -1,0 +1,25 @@
+name: Bug report
+description: The brain does something the prompts or rules say it shouldn't
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What was said, what you expected Utter to do, and what it did instead. Leave out your project secret and your users' data.
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Code
+      description: The smallest action list and conversation that shows it, or a failing test.
+      render: ts
+  - type: input
+    id: env
+    attributes:
+      label: Versions
+      description: utter-brain and Node
+      placeholder: "utter-brain 0.1.0, Node 22"
+    validations:
+      required: true
